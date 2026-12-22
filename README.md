@@ -76,7 +76,7 @@ The histogram illustrates the distribution of measurement outcomes and demonstra
 ## How to Run the Project
 
 1. Clone or download this repository.
-2. Open `Quantum.ipynb` using Google Colab or Jupyter Notebook.
+2. Open `GHZ CIRCUIT.ipynb` using Google Colab or Jupyter Notebook.
 3. Install the required dependencies:
 
 ```bash
